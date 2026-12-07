@@ -13,3 +13,7 @@ Python programming and cybersecurity learning tasks.
 
 To document my practical learning and development
 in cybersecurity, Linux administration and programming.
+## Git Branching
+
+Feature branches allow changes to be developed
+separately before merging into the main branch.
